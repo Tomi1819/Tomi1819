@@ -24,7 +24,11 @@
   </tr>
   <tr>
     <td>🎯 <b>Focus</b></td>
-    <td>RESTful APIs with ASP.NET Core</td>
+    <td>RESTful APIs with ASP.NET Core · Cloud · CI/CD · Infrastructure</td>
+  </tr>
+  <tr>
+    <td>🔐 <b>Exploring</b></td>
+    <td>Cybersecurity · Application security · Penetration testing</td>
   </tr>
   <tr>
     <td>🎓 <b>Education</b></td>
@@ -33,10 +37,6 @@
   <tr>
     <td>📜 <b>Certified</b></td>
     <td>Back-End Software Engineer with C# - SoftUni</td>
-  </tr>
-  <tr>
-    <td>🌱 <b>Learning</b></td>
-    <td>Cloud technologies · CI/CD pipelines · Infrastructure</td>
   </tr>
 </table>
 
